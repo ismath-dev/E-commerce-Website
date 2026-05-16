@@ -37,10 +37,10 @@ The main purpose of this project is to improve my frontend development skills by
 - Frontend Project Organization
 
 🌐 Live Demo
-(Add your GitHub Pages live website link here)
+(https://ismath-dev.github.io/E-commerce-Website/)
 
 📂 GitHub Repository
-()
+(https://github.com/ismath-dev/E-commerce-Website)
 
 ✨ Author
 Shaik Ismath Unnisa
