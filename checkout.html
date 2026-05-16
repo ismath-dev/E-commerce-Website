@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h1>💳 Checkout</h1>
+</header>
+
+<div class="center-box">
+
+<h2>Billing Details</h2>
+
+<form class="checkout-form">
+
+<input type="text" placeholder="Full Name" required>
+<input type="text" placeholder="Phone Number" required>
+<input type="email" placeholder="Email Address">
+<input type="text" placeholder="Full Address">
+<input type="text" placeholder="City">
+<input type="text" placeholder="Pincode">
+
+</form>
+
+<h2>Order Summary</h2>
+
+<table class="table">
+
+<tr>
+  <th>Product</th>
+  <th>Price</th>
+</tr>
+
+<tr>
+  <td>Makeup Kit</td>
+  <td>₹299</td>
+</tr>
+
+<tr>
+  <td>Skincare Set</td>
+  <td>₹399</td>
+</tr>
+
+<tr>
+  <td>Perfume</td>
+  <td>₹599</td>
+</tr>
+
+</table>
+
+<h3 class="total">Total Payable: ₹1297</h3>
+
+<label for="order-toggle" class="pay-btn">Place Order</label>
+
+</div>
+
+<input type="checkbox" id="order-toggle">
+
+<div class="popup">
+  <div class="popup-box">
+    <h2>🎉 Order Placed Successfully!</h2>
+    <label for="order-toggle" class="close-btn">OK</label>
+  </div>
+</div>
+
+</body>
+</html>
